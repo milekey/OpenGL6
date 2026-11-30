@@ -15,16 +15,15 @@ android {
         minSdk = 30
         targetSdk = 37
         versionCode = 1
-        versionName = "20251130"
+        versionName = "20261130"
     }
 
     buildTypes {
         release {
-            isMinifyEnabled = false
-            proguardFiles(
-                    getDefaultProguardFile("proguard-android-optimize.txt"),
-                    "proguard-rules.pro"
-            )
+            optimization {
+                enable = true
+                packageScope = setOf("androidx.**", "kotlin.**", "kotlinx.**")
+            }
         }
     }
     compileOptions {
