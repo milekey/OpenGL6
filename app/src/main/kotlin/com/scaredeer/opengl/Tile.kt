@@ -16,7 +16,7 @@ private val TAG = Tile::class.simpleName
 class Tile(
     private val shaderProgram: ShaderProgram,
     left: Int, top: Int,
-    private val textureName: Int,
+    private val textureName: Int
 ) {
 
     companion object {

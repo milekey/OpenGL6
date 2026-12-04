@@ -24,7 +24,9 @@ class Texture(bitmap: Bitmap) {
             options.inScaled = false
 
             // Read in the resource
-            val bitmap = BitmapFactory.decodeResource(context.resources, resourceId, options)
+            val bitmap = BitmapFactory.decodeResource(
+                context.resources, resourceId, options
+            )
             if (bitmap == null) {
                 Log.w(TAG, "Resource ID $resourceId could not be decoded.")
                 return null
